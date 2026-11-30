@@ -10,13 +10,15 @@ A marketing lead or founder at an ecommerce brand spending on Google, Meta and o
 
 1. Passo looks after all of a store's ad channels.
 2. Stores that leave their ads fully to the platforms' automation are being taken advantage of. Google and Meta's automation is built to spend the merchant's money in ways that suit Google and Meta.
-3. Passo is on the merchant's side. We take no money from any ad platform.
+3. Passo is on the merchant's side. We present ourselves as independent experts. We never mention whether we take money from the platforms: nobody assumes we do, and raising it plants the doubt.
 
 Every page should support at least one of these three points. The homepage leads with them.
 
 ## The homepage's job
 
 The one action we want from the homepage is a free health check. Every section should lead towards it, and the main button on the page is always the health check.
+
+The health check is not open to everyone. Anyone can request a code to get started, so the main button reads "Request your free health check" and goes to the code request page. A smaller link serves people who already have a code.
 
 The health check is where we show our workings for that merchant's own account. The homepage explains what we look for and promises the evidence. The health check delivers it.
 
@@ -29,7 +31,7 @@ We persuade with evidence of waste and by showing our workings.
 - Promise specifics: each finding comes with the evidence, what it costs the merchant and what to do about it.
 - Point to the health check as the place to see this for their own store.
 
-We do not sell Passo on being AI-powered or automated. Every agency and tool says that now. How we use automation can appear on How it works, as a description of method. It never appears as a headline or a selling point.
+We do not sell Passo on being AI-powered or automated. Every agency and tool says that now. How we use automation can appear on How it works, as a description of method. It never appears as a headline or a selling point. The one exception is the homepage headline, "Media agents, working for you", which stays.
 
 ## Voice
 
@@ -49,6 +51,7 @@ A confident, senior agency that is happy to name the problem.
 - Jordan's background (PlayStation, Native Instruments, years buying media). This belongs on the About page only.
 - Claims about AI, agents or automation as a selling point.
 - Platform features described as Passo's own.
+- Statements that we take no money from Google, Meta or other platforms.
 
 ## House style
 
@@ -71,11 +74,10 @@ A confident, senior agency that is happy to name the problem.
 5. Is anything sold on AI or automation?
 6. Does any sentence break the house style above?
 
-## Current homepage lines that break these rules
+## Homepage lines replaced on 30 November 2026
 
 | Line | Problem |
 |---|---|
-| "Media agents, working for you." | Sells on agents and automation. |
 | "We use automation to show what's driving growth for you, instead of driving the platforms' margins." | Sells on automation; contrastive binary. |
 | "We bought media for PlayStation and Native Instruments. Now we put that to work for your store." | Founder background on the homepage. |
 | "We have spent our careers buying media on the brand side" | Founder background on the homepage. |
