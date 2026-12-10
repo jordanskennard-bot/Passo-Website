@@ -155,6 +155,18 @@ img { max-width: 100%; display: block; }
 
 .nav-cta:hover { background: var(--ink-primary); color: var(--paper-bg); }
 
+/* Sign in to the client portal, beside the waitlist button. */
+.nav-end { display: flex; align-items: center; gap: 20px; flex-shrink: 0; white-space: nowrap; }
+.nav-signin {
+  color: var(--ink-primary);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 2px;
+}
+.nav-signin:hover { border-color: var(--ink-primary); }
+
 /* ─── Buttons ──────────────────────────────────────────────────────────── */
 
 .btn-primary {
